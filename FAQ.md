@@ -1,0 +1,26 @@
+[//]: # (Comment: Every Question in this list has two spaces at the end THAT MUST NOT BE REMOVED!!)
+
+## `licenses` task
+
+**Q.** How comprehensive and reliable is the license detection logic?  
+**A.** While it makes a pretty good effort to find license information included in the published artifacts for a project's dependencies, and [falls back](https://github.com/pmonks/tools-licenses/blob/data/fallbacks.edn) on manually verified information when necessary, this logic is no substitute for a forensic software license compliance service (such as [WhiteSource](https://www.whitesourcesoftware.com/), [fossa](https://fossa.com/), [SourceAuditor](https://sourceauditor.com/compliance/index.php/legal-and-compliance-professionals/) etc.).  It is, however, substantially cheaper than those services.
+
+**Q.** The license task says "Unable to determine licenses for these dependencies", gives me a list of deps and then asks me to raise an issue [here](https://github.com/pmonks/tools-licenses/issues/new?assignees=pmonks&labels=unknown+licenses&template=Unknown_licenses.md). Why?  
+**A.** If an artifact contains no identifiable license information, the logic falls back on a [manually curated list of dependency -> licenses](https://github.com/pmonks/tools-licenses/blob/data/fallbacks.edn).  That message appears when there is no identifiable license information in the artifact AND the dependency has no fallback information either.  By raising a bug including the list of deps(s) that the tool emitted, you give me the opportunity to manually determine the licenses for those dep(s) and update the fallback list accordingly.
+
+**Q.** When the fallback list is updated, will I need to update my new version of tools-licenses to get it?  
+**A.** No - the fallback list is retrieved at runtime, so any updates to it will be picked up soon after they are made by all versions of tools-licenses.
+
+**Q.** Doesn't that mean that tools-licenses requires an internet connection in order to function?  
+**A.** Yes.  The [SPDX license list](https://spdx.org/licenses/) is retrieved at runtime too.
+
+## `check-asf-compliance` task
+
+**Q.** What is this?  
+**A.** The [Apache Software Foundation](https://www.apache.org/) openly publishes [their 3rd party license policy](https://www.apache.org/legal/resolved.html) for open source projects that they host.  This provides those projects that contain, distribute, or depend upon other open source software published under other (non-Apache) licenses with legal guidance on whether those licenses are compatible with the Apache license.  This task attempts to check your project against that policy.
+
+**Q.** But I don't intend to host my project with the Apache Software Foundation?  
+**A.** That may be so, but you should still be carefully considering whether the restrictions (if any) that the licenses of 3rd party software that you include, distribute, or depend upon from your project are appropriate or not.  Those restrictions may place onerous burdens on you and/or the users of your project and/or be at conflict with the license you have chosen for your own project.  The ASF's policy can help with that due diligence, as it was constructed and is maintained by some of the most experienced Open Source legal folks in the industry.
+
+**Q.** But my project isn't Apache licensed?  
+**A.** In that case this task will be a lot less useful for you, as the Apache-2.0 license is the frame of reference for the ASF's policy (all software hosted by the ASF must be Apache licensed).  The task will still "do something", of course, it's just that you will need to interpret the information it provides for yourself.
