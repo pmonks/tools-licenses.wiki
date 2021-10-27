@@ -14,7 +14,7 @@
 **Q.** Doesn't that mean that tools-licenses requires an internet connection in order to function?  
 **A.** Yes.  The [SPDX license list](https://spdx.org/licenses/) is retrieved at runtime too.
 
-## `check-asf-compliance` task
+## `check-asf-policy` task
 
 **Q.** What is this?  
 **A.** The [Apache Software Foundation](https://www.apache.org/) openly publishes [their 3rd party license policy](https://www.apache.org/legal/resolved.html) for open source projects that they host.  This provides those projects that contain, distribute, or depend upon other open source software published under other (non-Apache) licenses with legal guidance on whether those licenses are compatible with the Apache license.  This task attempts to check your project against that policy.
