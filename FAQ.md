@@ -3,7 +3,7 @@
 ## General
 
 **Q.** Are you an open source lawyer / why should I trust that you know anything about this stuff?  
-**A.** **I am not a lawyer, and neither I nor this tool provide legal advice!**  But I did work for an [open source software foundation](https://www.finos.org/) (now part of the Linux Foundation) for some years, and as part of that role worked closely with the Foundation's legal counsel (an open source specialist), and more peripherally with other software license legals folks, the SPDX group, Linux Foundation staff, etc.  As a result I have a perhaps-slightly-more-than-layman's understanding of this space, but more importantly a very great appreciation for how critically important due diligence is when using / incorporating 3rd party open source software.
+**A.** **I am not a lawyer, and neither I nor this tool provide legal advice!**  But I did work for an [open source software foundation](https://www.finos.org/) (now part of the Linux Foundation) for some years, and as part of that role worked closely with the Foundation's legal counsel (an open source specialist) on matters including open source licensing, and more peripherally with other software license legals folks, the SPDX group, Linux Foundation staff, etc.  As a result I have a perhaps-slightly-more-than-layman's understanding of this space, but more importantly a very great appreciation for how critically important due diligence is when using / incorporating 3rd party open source software.
 
 **Q.** If this isn't legal advice, what is the point of tool-licenses?  
 **A.** To help expedite the _inherently manual_ open source license due diligence you (should) perform on your projects.
