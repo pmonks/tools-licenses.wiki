@@ -26,7 +26,7 @@
 **A.** Yes it will.  Sadly the vast majority of JVM-ecosystem libraries (including Clojure libraries) don't yet use things like SPDX to express those kinds of more complex / nuanced licensing situations, so there's no automated way for a tool (any tool) to detect whether any given license fragment found in an artifact refers to that artifact or something upstream.  All I can suggest is that you treat dependencies that have multiple licenses detected as something that will need further investigation.
 
 **Q.** But I'm using an upstream dependency that requires me to include their license in my derivative work; how should I handle this?  
-**A.** For starters make it easy for someone to manually figure out that that's what's going on; you might have something in your README, or place the upstream dependency's license text in some kind of "namespaced" folder structure, or whatnot.  You might also consider putting those license texts in [a file that `tools-licenses` doesn't scan for license fragments](https://github.com/pmonks/tools-licenses/blob/main/src/tools_licenses/tasks.clj#L102) (`NOTICES` is a good choice, for example).
+**A.** For starters make it easy for someone to manually figure out that that's what's going on; you might have some explanatory text in your README, or place the upstream dependency's license text in some kind of "namespaced" folder structure, or wotnot.  You might also consider putting those license texts in [a file that `tools-licenses` doesn't scan for license fragments](https://github.com/pmonks/tools-licenses/blob/main/src/tools_licenses/tasks.clj#L102) (`NOTICES` is a good choice, for example).
 
 ## `check-asf-policy` task
 
