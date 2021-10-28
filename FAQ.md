@@ -1,5 +1,10 @@
 [//]: # (Comment: Every Question in this list has two spaces at the end THAT MUST NOT BE REMOVED!!)
 
+## General
+
+**Q.** Are you an open source lawyer / why should we trust that you know anything about this stuff?  
+**A.** **I AM NOT A LAWYER!!**  But I did work for an [open source software foundation](https://www.finos.org/) (now part of the Linux Foundation) for some years, and as part of that role worked closely with the Foundation's legal counsel (an open source specialist), and more peripherally with other software license legals folks, the SPDX group, Linux Foundation staff, etc.  As a result I have a perhaps-slightly-more-than-layman's understanding of this space, but more importantly a very great appreciation for how critically important due diligence is when using / incorporating 3rd party open source software.
+
 ## `licenses` task
 
 **Q.** How comprehensive and reliable is the license detection logic?  
