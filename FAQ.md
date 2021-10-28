@@ -10,6 +10,9 @@
 **Q.** How comprehensive and reliable is the license detection logic?  
 **A.** While it makes a pretty good effort to find license information included in the published artifacts for a project's dependencies, and [falls back](https://github.com/pmonks/tools-licenses/blob/data/fallbacks.edn) on manually verified information when necessary, this logic is no substitute for a forensic software license compliance service (such as [WhiteSource](https://www.whitesourcesoftware.com/), [fossa](https://fossa.com/), [SourceAuditor](https://sourceauditor.com/compliance/index.php/legal-and-compliance-professionals/) etc.).  It is, however, substantially cheaper than those services.
 
+**Q.** Why not use [SPDX's matching guidelines](https://spdx.dev/license-list/matching-guidelines/)? That seems like a more robust approach.  
+**A.** [That is absolutely being considered](https://github.com/pmonks/tools-licenses/issues/10).  I'd love to hear your comments / thoughts / suggestions!
+
 **Q.** The license task says "Unable to determine licenses for these dependencies", gives me a list of deps and then asks me to raise an issue [here](https://github.com/pmonks/tools-licenses/issues/new?assignees=pmonks&labels=unknown+licenses&template=Unknown_licenses.md). Why?  
 **A.** If an artifact contains no identifiable license information, the logic falls back on a [manually curated list of dependency -> licenses](https://github.com/pmonks/tools-licenses/blob/data/fallbacks.edn).  That message appears when there is no identifiable license information in the artifact AND the dependency has no fallback information either.  By raising a bug including the list of deps(s) that the tool emitted, you give me the opportunity to manually determine the licenses for those dep(s) and update the fallback list accordingly.
 
@@ -18,6 +21,12 @@
 
 **Q.** Doesn't that mean that tools-licenses requires an internet connection in order to function?  
 **A.** Yes.  The [SPDX license list](https://spdx.org/licenses/) is retrieved at runtime too.
+
+**Q.** What if an artifact includes licenses from other software it depends upon / incorporates? Won't that be mis-reported as a license for the dependency that artifact is part of itself?  
+**A.** Yes it will.  Sadly the vast majority of JVM-ecosystem libraries (including Clojure libraries) don't yet use things like SPDX to express those kinds of more complex / nuanced licensing situations, so there's no automated way for a tool (any tool) to detect whether any given license fragment found in an artifact refers to that artifact or something upstream.  All I can suggest is that you treat dependencies that have multiple licenses detected as something that will need further investigation.
+
+**Q.** But I'm using an upstream dependency that requires me to include their license in my derivative work; how should I handle this?  
+**A.** For starters make it easy for someone to manually figure out that that's what's going on; you might have something in your README, or place the upstream dependency's license text in some kind of "namespaced" folder structure, or whatnot.  You might also consider putting those license texts in [a file that `tools-licenses` doesn't scan for license fragments](https://github.com/pmonks/tools-licenses/blob/main/src/tools_licenses/tasks.clj#L102) (`NOTICES` is a good choice, for example).
 
 ## `check-asf-policy` task
 
