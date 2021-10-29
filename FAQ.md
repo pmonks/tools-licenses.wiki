@@ -19,7 +19,7 @@
  * for "freeform text" files (`LICENSE`, `COPYING`, `LICENSE.txt`, etc.), the code pulls out the first two non-blank lines of content in the file, and then uses regular expressions to match that text against official license names in the SPDX license list, plus a known set of [common "aliases"](https://github.com/pmonks/tools-licenses/blob/1.0.36/src/tools_licenses/spdx.clj#L90-L118).
  * there is also an [open enhancement request to process SPDX documents](https://github.com/pmonks/tools-licenses/issues/11), however this is currently low priority as the use of SPDX documents is almost unheard of in the Java and Clojure ecosystems (sadly...)
 
-After all of that, if a given dependency still has no licenses detected (which can happen when they don't contain any "probable license files", a situation that is sadly more common in the Java and Clojure ecosystems than you might expect...), the tools falls back on a ]manually curated map of dependency -> license associations](https://github.com/pmonks/tools-licenses/blob/data/fallbacks.edn).
+After all of that, if a given dependency still has no licenses detected (which can happen when they don't contain any "probable license files", a situation that is sadly more common in the Java and Clojure ecosystems than you might expect...), the tools falls back on a [manually curated map of dependency -> license associations](https://github.com/pmonks/tools-licenses/blob/data/fallbacks.edn).
 
 **Q.** Why not use [SPDX's matching guidelines](https://spdx.dev/license-list/matching-guidelines/) for "freeform text" files? That seems like a more robust approach.  
 **A.** [That is absolutely being considered](https://github.com/pmonks/tools-licenses/issues/10).  I'd love to hear your comments / thoughts / suggestions!
