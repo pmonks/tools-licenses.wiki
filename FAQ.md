@@ -8,6 +8,9 @@
 **Q.** If this isn't legal advice, what is the point of tools-licenses?  
 **A.** To help expedite the _inherently manual_ open source license due diligence you (should) perform on your projects.
 
+**Q.** Why aren't the same total license counts reported by the `licenses` and `check-asf-policy` tasks?  
+**A.** Because some dependencies have multiple licenses, and the `check-asf-policy` task only uses the least restrictive one to categorise that dependency.
+
 ## `licenses` task
 
 **Q.** How comprehensive and reliable is the license detection logic?  
