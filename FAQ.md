@@ -44,11 +44,4 @@ After all of that, if a given dependency still has no licenses detected (which c
 
 ## `check-asf-policy` task
 
-**Q.** What is this?  
-**A.** The [Apache Software Foundation](https://www.apache.org/) openly publishes [their 3rd party license policy](https://www.apache.org/legal/resolved.html) for open source projects that they host.  This provides those projects that contain, distribute, or depend upon other open source software published under other (non-Apache) licenses with legal guidance on whether those licenses are compatible with the Apache license.  This task attempts to check your project against that policy.
-
-**Q.** But I don't intend to host my project with the Apache Software Foundation?  
-**A.** That may be so, but you should still be carefully considering whether the restrictions (if any) that the licenses of 3rd party software that you include, distribute, or depend upon from your project are appropriate or not.  Those restrictions may place onerous burdens on you and/or the users of your project and/or be at conflict with the license you have chosen for your own project.  The ASF's policy can help with that due diligence, as it was constructed and is maintained by some of the most experienced Open Source legal folks in the industry.
-
-**Q.** My project isn't Apache licensed, is this task relevant?  
-**A.** In that case this task will be a lot less useful for you, as the Apache-2.0 license is the frame of reference for the ASF's policy (as all software hosted by the ASF must be Apache licensed), and license compatibility isn't necessarily symmetric ([here's a good primer on this](https://en.wikipedia.org/wiki/License_compatibility#Compatibility_of_FOSS_licenses)).  The task will still "do something", of course, it's just that you will need to interpret the information it provides for yourself and/or with legal guidance.
+[See the `asf-cat` project's FAQ](https://github.com/pmonks/asf-cat/wiki/FAQ).
