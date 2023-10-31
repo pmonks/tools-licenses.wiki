@@ -13,16 +13,13 @@
 
 ## `licenses` task
 
-[See the `lice-comb` project's FAQ](https://github.com/pmonks/lice-comb/wiki/FAQ).
+**Q.** I see some `Unlisted (<some text>)` licenses in the output. What does this mean?  
+**A.** It means that the logic found some license text, but couldn't figure out which license it represented.  Please raise an issue [here](https://github.com/pmonks/lice-comb/issues/new?assignees=pmonks&labels=unknown+licenses&template=Unknown_licenses.md), including the full text of the `Unlisted (<some text>)` "license" shown in the output.
 
-**Q.** The license task says "Unable to determine licenses for these dependencies", gives me a list of deps and then asks me to raise an issue [here](https://github.com/pmonks/lice-comb/issues/new?assignees=pmonks&labels=unknown+licenses&template=Unknown_licenses_tools.md). Why?  
-**A.** That message appears when there is no identifiable license information in the dependency's artifacts AND the dependency has no fallback information either.  By raising a bug including the list of deps(s) that the tool emitted, you give me the opportunity to manually determine the licenses for those dep(s) and update the fallback list accordingly.
+**Q.** Why is "public domain" not shown with an SPDX license identifier?  
+**A.** Because there is no such SPDX license identifier.  Legally, "public domain" is not a licensing mechanism, and has substantial variance in legal meaning across different jurisdictions; it doesn't even exist as a legal concept in some countries (Germany, for example).  [This SPDX wiki page](https://wiki.spdx.org/view/Legal_Team/Decisions/Dealing_with_Public_Domain_within_SPDX_Files) goes into more detail.
 
-**Q.** When the fallback list is updated, will there be a new release of tools-licenses that I have to upgrade to, to get the new fallback(s)?  
-**A.** No - the fallback list is retrieved at runtime, so any updates to it will be picked up soon after they are made by all versions of tools-licenses.
-
-**Q.** Doesn't that mean that tools-licenses requires an internet connection in order to function?  
-**A.** Yes.  The [SPDX license list](https://spdx.org/licenses/) is retrieved at runtime too.
+[See also the `lice-comb` project's FAQ](https://github.com/pmonks/lice-comb/wiki/FAQ).
 
 ## `check-asf-policy` task
 
