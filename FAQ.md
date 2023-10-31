@@ -1,5 +1,9 @@
 [//]: # (Comment: Every Question in this list has two spaces at the end THAT MUST NOT BE REMOVED!!)
 
+## Disclaimer
+
+**The author and contributors to `tools-licenses` are not lawyers, and neither they nor `tools-licenses` itself provide legal advice. This is simply a tool that might help you and your legal counsel perform licensing due diligence on your projects.**
+
 ## General
 
 **Q.** Are you an open source lawyer / why should I trust that you know anything about this stuff?  
