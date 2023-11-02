@@ -12,19 +12,13 @@
 **Q.** If this isn't legal advice, what is the point of tools-licenses?  
 **A.** To help expedite the _inherently manual_ open source license due diligence you (should) perform on your projects.
 
-**Q.** Why aren't the same total license counts reported by the `licenses` and `check-asf-policy` tasks?  
-**A.** Because some dependencies have multiple licenses, and the `check-asf-policy` task only uses the least restrictive one to categorise that dependency.
+**Q.** Why aren't the total license counts reported by the `licenses` and `check-asf-policy` tasks the same?  
+**A.** Because some dependencies have multiple license expressions, and the `check-asf-policy` task only uses the least restrictive one to categorise that dependency.
 
 ## `licenses` task
 
-**Q.** I see some `Unlisted (<some text>)` licenses in the output. What does this mean?  
-**A.** It means that the logic found some license text, but couldn't figure out which license it represented.  Please raise an issue [here](https://github.com/pmonks/lice-comb/issues/new?assignees=pmonks&labels=unknown+licenses&template=Unknown_licenses.md), including the full text of the `Unlisted (<some text>)` "license" shown in the output.
-
-**Q.** Why is "public domain" not shown with an SPDX license identifier?  
-**A.** Because there is no such SPDX license identifier.  Legally, "public domain" is not a licensing mechanism, and has substantial variance in legal meaning across different jurisdictions; it doesn't even exist as a legal concept in some countries (Germany, for example).  [This SPDX wiki page](https://wiki.spdx.org/view/Legal_Team/Decisions/Dealing_with_Public_Domain_within_SPDX_Files) goes into more detail.
-
-[See also the `lice-comb` project's FAQ](https://github.com/pmonks/lice-comb/wiki/FAQ).
+[Please see the `lice-comb` project's FAQ](https://github.com/pmonks/lice-comb/wiki/FAQ).
 
 ## `check-asf-policy` task
 
-[See the `asf-cat` project's FAQ](https://github.com/pmonks/asf-cat/wiki/FAQ).
+[Please see the `asf-cat` project's FAQ](https://github.com/pmonks/asf-cat/wiki/FAQ).
