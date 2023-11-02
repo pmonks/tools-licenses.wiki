@@ -17,6 +17,9 @@
 
 ## `licenses` task
 
+**Q.** I see `Unidentified (<text>)` in the output.  What should I do?  
+**A.** Please raise an issue [here](https://github.com/pmonks/lice-comb/issues/new?assignees=pmonks&labels=unknown+licenses&template=Unknown_licenses.md), including the entire text within the parentheses, and ideally also the source (the file or dependency or whatever) that resulted in that output.  This is highly likely to be a bug.
+
 [Please see the `lice-comb` project's FAQ](https://github.com/pmonks/lice-comb/wiki/FAQ).
 
 ## `check-asf-policy` task
